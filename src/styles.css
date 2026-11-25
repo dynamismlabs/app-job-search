@@ -5,7 +5,8 @@
    screens.css, in black and white like Ri. This file is Job Search's own screens. */
 @theme { --font-sans: var(--app-font); }
 /* The page around Job Search's own screens takes their background, light or dark (Ri's kit tokens, src/view/kit/styles.ts). */
-:root, :root[data-theme="dark"] { --app-bg: var(--ri-bg, oklch(0.999 0 0)); }
+:root { --app-bg: var(--ri-bg, hsl(0 0% 100%)); }
+:root[data-theme="dark"] { --app-bg: var(--ri-bg, hsl(0 0% 5%)); }
 .app-header { height: 94px; display: flex; align-items: center; justify-content: space-between; padding: 0 6%; border-bottom: 1px solid var(--app-line); }
 .brand { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 600; letter-spacing: -.7px; }
 .brand-mark { width: 31px; height: 33px; font-size: 30px; color: var(--accent); line-height: 1; }
